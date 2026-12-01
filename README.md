@@ -1,9 +1,9 @@
-# Arctechture
+# Architecture
 
 **Author:** Michael Unogwu  
 **Version:** 1.0.0 (Read-Only)
 
-`arctechture` is a lightweight command-line utility built in Go that performs AI-assisted architectural reviews of Go codebases. Instead of dumping entire source files into an LLM prompt, it uses Abstract Syntax Tree (AST) parsing to generate a compact, token-efficient JSON summary of your project's structure, then routes it through Google's Gemini API with multi-key rate-limit fallback.
+`architecture` is a lightweight command-line utility built in Go that performs AI-assisted architectural reviews of Go codebases. Instead of dumping entire source files into an LLM prompt, it uses Abstract Syntax Tree (AST) parsing to generate a compact, token-efficient JSON summary of your project's structure, then routes it through Google's Gemini API with multi-key rate-limit fallback.
 
 ## Features
 
@@ -29,7 +29,7 @@
 ## Setup
 
 ```bash
-cd arctechture
+cd architecture
 
 # Required: comma-separated Gemini API keys (do not commit keys)
 export GEMINI_API_KEYS="your_key_1,your_key_2"
